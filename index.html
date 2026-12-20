@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Madam Shifuu G 💗</title>
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Trebuchet MS', sans-serif;
+  color: #fff7fc;
+  background:
+    radial-gradient(circle at 15% 20%, #a95b91 0%, transparent 35%),
+    radial-gradient(circle at 85% 80%, #78518f 0%, transparent 40%),
+    linear-gradient(135deg, #3c173c, #793b72, #b66c9b);
+  overflow-x: hidden;
+}
+
+.screen {
+  display: none;
+  min-height: 100vh;
+  width: 100%;
+  padding: 35px 18px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.screen.active {
+  display: flex;
+  animation: dreamyEnter 1s ease;
+}
+
+.card {
+  width: 100%;
+  max-width: 650px;
+  padding: 42px 28px;
+  border: 1px solid rgba(255, 220, 245, .55);
+  border-radius: 28px;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 224, 243, .19),
+    rgba(255, 255, 255, .08)
+  );
+  box-shadow:
+    0 0 35px rgba(255, 174, 226, .25),
+    0 15px 55px rgba(25, 5, 35, .3);
+  backdrop-filter: blur(15px);
+}
+
+h1 {
+  font-size: clamp(30px, 6vw, 46px);
+  margin: 18px 0;
+  color: #ffffff;
+  text-shadow: 0 0 18px rgba(255, 196, 231, .6);
+}
+
+h2 {
+  margin: 15px 0;
+  color: #ffffff;
+}
+
+p {
+  line-height: 1.8;
+}
+
+button {
+  border: 1px solid rgba(255, 255, 255, .7);
+  border-radius: 50px;
+  padding: 15px 28px;
+  margin-top: 24px;
+  background: linear-gradient(135deg, #ffb6dc, #d889c0, #b66eaa);
+  color: #542347;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 22px rgba(255, 180, 225, .4);
+  transition: transform .3s, box-shadow .3s;
+}
+
+button:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 0 30px rgba(255, 205, 238, .7);
+}
+
+.flower {
+  font-size: 30px;
+  margin-bottom: 15px;
+  animation: gentleGlow 3s infinite alternate;
+}
+
+@keyframes dreamyEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes gentleGlow {
+  from {
+    filter: drop-shadow(0 0 3px #ffc5e8);
+  }
+  to {
+    filter: drop-shadow(0 0 15px #ffe0f3);
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 30px 19px;
+  }
+
+  button {
+    max-width: 100%;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME SCREEN -->
+<section class="screen active" id="welcome">
+<div class="card">
+    <div class="flower">🌸</div>
+    <p>A little something made just for you</p>
+
+    <h1>Madam Shifuu G 💗</h1>
+
+    <p>
+        Some people make the world a little
+        more beautiful just by being in it.
+        <br><br>
+        This little surprise is for one of them.
+    </p>
+
+    <button onclick="goTo('envelope')">
+        Open Your Special Gift 💌
+    </button>
+
+    <div class="small">Made with love ♡</div>
+</div>
+</section>
+
+<!-- ENVELOPE SCREEN -->
+<section class="screen" id="envelope">
+<div class="card">
+    <div class="flower">🌷</div>
+    <h1>A Little Letter For You</h1>
+
+    <p>
+        I have something special to tell you.
+        <br>
+        Please open this little envelope.
+    </p>
+
+    <div class="envelope" onclick="openLetter()">💌</div>
+
+    <p class="small">Tap the envelope to open your letter ♡</p>
+
+    <div class="letter" id="letter">
+        <h2 style="text-align:center;color:#c45c8c;">
+            Dear Madam Shifuu G 🌸
+        </h2>
+
+        <p style="margin-top:18px;">
+            As this New Year begins, I just want to wish you
+            endless happiness, peace and beautiful moments.
+            <br><br>
+
+            Aap meri zindagi ke un khaas logon mein se hain
+            jin ki khushi mere liye bohot maayne rakhti hai.
+            <br><br>
+
+            Chahe hum kitne bhi door hon, meri dua hai ke
+            aapke har din mein muskurahat ho aur har naya
+            din aapke liye khoobsurat khushiyan lekar aaye.
+            <br><br>
+
+            May all your little dreams come true.
+            You deserve so much happiness. 💗
+            <br><br>
+<span style="display:block; text-align:center; margin-top:20px; font-size:24px; font-weight:bold; color:#d63384;">
+I love you, meri mohtarma. ❤️
+</span>
+        </p>
+
+        <div class="signature">
+            With lots of good wishes,<br>
+            Someone who wishes you the best ♡
+        </div>
+
+        <button onclick="goTo('wishes')">
+            One More Surprise ✨
+        </button>
+    </div>
+</div>
+</section>
+
+
+<!-- SPECIAL WISHES SCREEN -->
+<section class="screen" id="wishes">
+  <div class="card">
+    <div class="flower">🌸 🌷 ✨ 🌷 🌸</div>
+
+    <h1 style="color:#c45c8c;">A Few Wishes For You 💗</h1>
+
+    <h2 style="color:#d63384;">Madam Shifuu G</h2>
+
+    <p style="font-size:18px; line-height:1.9; margin-top:20px;">
+      May your days be filled with endless smiles,
+      beautiful moments and peaceful nights. 🌙
+      <br><br>
+      May every little dream in your heart find
+      its way to reality. ✨
+      <br><br>
+      Aap hamesha khush rahein, muskurati rahein,
+      aur aapki zindagi khoobsurat khushiyon se bhari rahe. 🌸
+    </p>
+
+    <div style="font-size:30px; margin:25px 0;">
+      💗 🌷 💗 🌷 💗
+    </div>
+
+    <button onclick="goTo('surprise')">
+      Let's Celebrate 🎀
+    </button>
+  </div>
+</section>
+
+
+<!-- LITTLE SURPRISE SCREEN -->
+<section class="screen" id="surprise">
+  <div class="card">
+    <div class="flower">🎀 💗 ✨ 💗 🎀</div>
+
+    <h1 style="color:#c45c8c;">A Little Surprise For You</h1>
+
+    <p style="font-size:18px; line-height:1.8;">
+      I have one more little thing to tell you... 💌
+    </p>
+
+    <button onclick="
+      document.getElementById('surpriseMessage').style.display='block';
+      this.style.display='none';
+    ">
+      Open Your Surprise 💗
+    </button>
+
+    <div id="surpriseMessage" style="display:none; margin-top:25px;">
+      <h2 style="color:#d63384;">You Are Special! 🌸</h2>
+      <p style="font-size:18px; line-height:1.8;">
+        No matter how far we are, I always wish to see you happy.
+        You deserve all the beautiful things in this world. ❤️
+      </p>
+      <div style="font-size:32px;">💗 🌷 ✨ 🌷 💗</div>
+
+      <button onclick="goTo('final')">
+        Happy New Year! 🎀
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL SCREEN -->
+<section class="screen" id="final">
+<div class="card">
+    <div class="flower">🎀✨🌸</div>
+
+    <h1>Happy New Year!</h1>
+
+    <h2 style="color:#c45c8c;margin:15px 0;">
+        Madam Shifuu G 💗
+    </h2>
+
+    <p>
+        May this year bring you countless reasons
+        to smile, beautiful memories and
+        happiness beyond imagination.
+        <br><br>
+        Stay happy, stay blessed and keep shining! 🌷
+    </p>
+
+    <div style="font-size:38px;margin-top:25px;">
+        💗 🌸 💗
+    </div>
+
+    <div class="small">A little surprise, made especially for you ♡</div>
+</div>
+</section>
+
+<script>
+function goTo(id) {
+    document.querySelectorAll(".screen").forEach(screen => {
+        screen.classList.remove("active");
+    });
+
+    document.getElementById(id).classList.add("active");
+    window.scrollTo(0,0);
+}
+
+function openLetter() {
+    document.getElementById("letter").classList.add("show");
+}
+
+const decorations = ["💗","💕","🌸","✨","🌷"];
+
+setInterval(() => {
+    const item = document.createElement("div");
+    item.className = "hearts";
+    item.textContent = decorations[
+        Math.floor(Math.random() * decorations.length)
+    ];
+
+    item.style.left = Math.random() * 100 + "vw";
+    item.style.fontSize = (16 + Math.random() * 17) + "px";
+    item.style.animationDuration = (7 + Math.random() * 5) + "s";
+
+    document.body.appendChild(item);
+
+    setTimeout(() => item.remove(),12000);
+},700);
+</script>
+
+</body>
+</html>
